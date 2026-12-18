@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="522" viewBox="0 0 880 522">
+<style>.t{font:700 24px system-ui,sans-serif;fill:#cffafe}.s{font:14px system-ui,sans-serif;fill:#8fc7d4}.name{font:600 14px system-ui,sans-serif;fill:#a5f3fc}.val{font:600 13px system-ui,sans-serif;fill:#cffafe}</style>
+<rect width="880" height="522" rx="24" fill="#04141a"/>
+<text x="36" y="44" class="t">ARA 2090 · Robot pet notebook</text>
+<text x="36" y="68" class="s">Suitability (cyan) vs care burden (slate), 0–100 · demo 2026-12-18</text>
+<text x="36" y="112" class="name">P2 · Allergy-Safe Cat at Home</text><rect x="270" y="92" width="388.5" height="16" rx="8" fill="#22d3ee"/><text x="668.5" y="105" class="val">73.3</text><rect x="270" y="116" width="111.3" height="12" rx="6" fill="#64748b" opacity="0.9"/><text x="391.3" y="126" class="val">21.0</text>
+<text x="36" y="176" class="name">P1 · Harbor Seal at the Clinic</text><rect x="270" y="156" width="369.4" height="16" rx="8" fill="#22d3ee"/><text x="649.4" y="169" class="val">69.7</text><rect x="270" y="180" width="147.3" height="12" rx="6" fill="#64748b" opacity="0.9"/><text x="427.3" y="190" class="val">27.8</text>
+<text x="36" y="240" class="name">P4 · Care-Home Dog</text><rect x="270" y="220" width="337.1" height="16" rx="8" fill="#22d3ee"/><text x="617.1" y="233" class="val">63.6</text><rect x="270" y="244" width="237.4" height="12" rx="6" fill="#64748b" opacity="0.9"/><text x="517.4" y="254" class="val">44.8</text>
+<text x="36" y="304" class="name">P6 · Weekend Visitor Cat</text><rect x="270" y="284" width="334.4" height="16" rx="8" fill="#22d3ee"/><text x="614.4" y="297" class="val">63.1</text><rect x="270" y="308" width="68.4" height="12" rx="6" fill="#64748b" opacity="0.9"/><text x="348.4" y="318" class="val">12.9</text>
+<text x="36" y="368" class="name">P3 · Classroom Dino</text><rect x="270" y="348" width="305.8" height="16" rx="8" fill="#22d3ee"/><text x="585.8" y="361" class="val">57.7</text><rect x="270" y="372" width="144.2" height="12" rx="6" fill="#64748b" opacity="0.9"/><text x="424.2" y="382" class="val">27.2</text>
+<text x="36" y="432" class="name">P5 · Always-Recording Bird</text><rect x="270" y="412" width="159.5" height="16" rx="8" fill="#22d3ee"/><text x="439.5" y="425" class="val">30.1</text><rect x="270" y="436" width="470.1" height="12" rx="6" fill="#64748b" opacity="0.9"/><text x="750.1" y="446" class="val">88.7</text>
+<text x="36" y="504" class="s">Local and private · fictional demo data · no therapeutic claim</text>
+</svg>
